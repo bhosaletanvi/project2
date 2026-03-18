@@ -1,0 +1,583 @@
+<html>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+        }
+        .page1{
+            height: 100vh;
+            width: 100vw;
+            /* border: 2px solid red; */
+        }
+        .navbar{
+            /* border: 2px solid green; */
+            height: 11%;
+            width: 100%;
+            display: flex;
+            gap: 10%;
+            padding: 0% 4% 0% 4%;
+            background-color: #043873;
+            color: white;
+            box-sizing: border-box;
+        }
+        .page1-content{
+            /* border: 3px solid rgb(128, 0, 34); */
+            height: 89%;
+            width: 100%;
+            background-color: #043873;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .logo{
+            width: 40%;
+            /* border: 2px solid white; */
+        }
+        /* .logo-img{
+            width: 100%;
+            height: 90%;
+        } */
+        .navbar-content{
+            display: flex;
+            gap: 6%;
+            width: 200%;
+            justify-content: center;
+            /* border: 2px solid red; */
+            align-items: center;
+            font-size: 19px;
+        }
+        .button-box{
+            /* border: 2px solid wheat; */
+            display: flex;
+            gap: 10%;
+            width: 100%;
+            height: 80%;
+            
+            
+            
+        }
+        .login{
+            padding:1% 8%;
+            /* height: 100%; */
+            background-color: #FFE492;
+            border-radius: 10px;
+            border: 1px solid #FFE492;
+            font-size: 16px;
+        }
+        .try{
+            padding:3% 4% 0% 4% ;
+            /* height: 100%; */
+            background-color: #4F9CF9;
+            border-radius: 10px;
+            border: 3px solid #4F9CF9;
+            color: white;
+            font-size: 18px;
+            display:flex;
+             }
+             .inner{
+                width: 80%;
+                height: 70%;
+                /* border: 2px solid white; */
+                display: flex;
+
+             }
+             .inner-content{
+                /* border: 2px solid red; */
+                width: 50%;
+                color: white;
+                padding-top:10% ;
+                display: flex;
+                flex-direction: column;
+                gap: 5%;
+             }
+             .inner-img{
+                /* border:2px solid red ; */
+                background-color: #A7CEFC;
+                flex-grow: 1;
+             }
+             .p1-heading{
+                font-size: 50px;
+                padding-right: 20%;
+             }
+             .page2{
+                /* border: 2px solid red; */
+                height: 90vh;
+                width: 100vw;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+             }
+             .page2-content{
+                    display: flex;
+                    /* border: 2px solid green; */
+                    height: 70%;
+                    width: 80%;
+                    /* gap: 5%; */
+             }
+            
+             .p2-inner{
+                /* border: 2px solid red; */
+                width: 53%;
+                padding-top:10% ;
+                display: flex;
+                flex-direction: column;
+                gap: 7%;
+                padding-right: 2%;
+             }
+             .p2-inner-img{
+                /* border:2px solid red; */
+                background-color: #A7CEFC;
+                width: 47%;
+             }
+             .getstart{
+                background-color: #4F9CF9;
+                padding: 2%;
+                width: 25%;
+                border-radius: 5px;
+                border: 2px solid #4F9CF9;
+                color: white;
+             }
+             .p3-inner-img{
+                /* border:2px solid red; */
+                background-color: #A7CEFC;
+                width: 43%;
+             }   
+              .p3-heading{
+                font-size: 50px;
+                padding-right: 20%;
+             }
+             .page3{
+                /* border: 2px solid red; */
+                height: 80vh;
+                width: 100vw;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                background-color: #043873;
+                color: white;
+             }
+             .page3-content{
+                    display: flex;
+                    /* border: 2px solid green; */
+                    height: 70%;
+                    width: 80%;
+                    /* gap: 5%; */
+             }
+            
+             .p3-inner{
+                /* border: 2px solid red; */
+                width: 53%;
+                padding-top:10% ;
+                display: flex;
+                flex-direction: column;
+                gap: 7%;
+                padding-right: 2%;
+             }
+            .page4{
+                width: 100vw;
+                height: 150vh;
+                /* border: 4px solid red; */
+                padding: 10% 8% 10% 8%;
+                box-sizing: border-box;
+            }
+            .page4-title{
+                /* border: 2px solid green; */
+                width: 92%;
+                height: 20%;
+                margin-bottom: 4%;
+            }
+            .page4-content{
+                /* border: 2px solid rgb(128, 0, 70); */
+                width: 92%;
+                height: 85%;
+                display: flex;
+                align-items: center;
+                gap: 2%;
+            }
+            .page4-title{
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                padding:0% 10%;
+                box-sizing: border-box;
+                gap: 10%;
+            }
+            .p4-title{
+                font-size: 40px;
+            }
+            .p4-content1{
+                /* border: 2px solid darkgreen; */
+                width: 38%;
+                height: 80%;
+                display: flex;
+                gap: 3%;
+                flex-direction: column;
+                padding: 2%;
+                box-sizing: border-box;
+                border: 1px solid #FFE492;
+                border-radius: 10px;
+            }
+            .c1-text{
+                display: flex;
+                gap: 10%;
+                flex-direction: column;
+                margin-bottom: 10%;
+            }
+            .p4-content2{
+                /* border: 2px solid rgb(228, 159, 205); */
+                width: 37%;
+                height: 95%;
+                display: flex;
+                gap: 3%;
+                background-color: #043873;
+                flex-direction: column;
+                padding: 7% 2% 0% 2%;
+                box-sizing: border-box;
+                color: #faf6e8;
+                /* border: 1px solid #FFE492; */
+                border-radius: 10px;
+
+            }
+            .c1-btn{
+                width: 40%;
+                padding: 5%;
+                border:1px solid #FFE492;
+                border-radius: 7px;
+                background: none;
+            }
+            .c2-btn{
+                width: 50%;
+                padding: 5%;
+                border:1px solid #4F9CF9;
+                border-radius: 7px;
+                background: none;
+                background-color: #4F9CF9;
+                color: white;
+            }
+            .page5{
+                width: 100vw;
+                height: 150vh;
+                /* border: 2px solid red; */
+            }
+            .sponsors{
+                height: 30%;
+                width: 100%;
+                /* border: 5px solid rgb(103, 79, 193); */
+                padding: 2% 0% 0% 0%;
+                box-sizing: border-box;
+                display: flex;
+                flex-direction: column;
+                gap: 5%;
+                align-items: center;
+                
+            }
+            .review{
+                height: 50%;
+                width: 100%;
+                /* border: 2px solid rgb(128, 96, 0); */
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                flex-direction: column;
+            }
+            .footer{
+                height: 20%;
+                width: 100%;
+                /* border: 2px solid rgb(0, 96, 128); */
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 5%;
+                padding: 8%;
+                box-sizing: border-box;
+                background-color: #043873;
+                color: #f0eada;
+            }
+            .sp-title{
+                height: 30%;
+                width: 40%;
+                /* border: 2px solid rgb(0, 96, 128); */
+                font-size: 20px;
+                display: flex;
+                justify-content: center;
+            }
+            .cmpny{
+                height: 75%;
+                width: 70%;
+                /* border: 2px solid rgb(230, 132, 112); */
+                display: flex;
+                gap: 9%;
+                align-items: center;
+                
+
+            }
+            .cpm-img{
+                width: 20%;
+                height: 80%;
+            }
+            .review-title{
+                width: 70%;
+                /* height: 20%; */
+                margin: 3% 0% 2% 0%;
+                /* border: 2px solid red; */
+                display: flex;
+                justify-content: center;
+                font-size: 20px;
+            }
+            .review-container{
+                width: 70%;
+                height: 80%;
+                /* border: 2px solid rgb(26, 255, 0); */
+                display: flex;
+                gap: 5%;
+                justify-content: center;
+                align-items: center;
+            }
+            .review-cards{
+                width: 28%;
+                height: 80%;
+                /* border: 2px solid rgb(102, 51, 196); */
+                display: flex;
+                flex-direction: column;
+                gap: 5%;
+                padding: 2%;
+                box-sizing: border-box;
+                border-radius: 5px;
+                box-shadow: 2px 2px 10px  rgba(35, 34, 34, 0.418);
+                font-size: 13px;
+            }
+            .profile{
+                display: flex;
+                gap: 5%;
+            }
+            .profile-data{
+                display: flex;
+                flex-direction: column;
+                gap:5%;
+            }
+            hr{
+                margin: 15px 0px;
+            }
+            .profile-img{
+                width: 40%;
+                height: 55%;
+                border-radius: 50%;
+            }
+            .f-inner{
+                width: 20%;
+                display: flex;
+                flex-direction: column;
+                gap: 6px;
+            }
+            .start-today-btn{
+                background-color: #4597fc;
+                padding: 5%;
+                width: 50%;
+                color: white;
+                border-radius: 5px;
+                border: 2px solid #4597fc ;
+            }
+            .logo-img{
+                width: 100%;
+                height: 100%;
+            }
+    </style>
+    <body>
+        <div class="page1">
+            <div class="navbar">
+                <div class="logo">
+                    <img class="logo-img" src="img/logo.png" alt="">
+                </div>
+                <div class="navbar-content">
+                    <p>products</p>
+                    <p>solution</p>
+                    <p>resources</p>
+                    <p>pricing</p>
+                    <div class="button-box">
+                    <button class="login">login</button>
+                    <button class="try">Try whitespcae free </button>
+                    </div>
+                </div>
+
+            </div>
+            <div class="page1-content">
+                <div class="inner">
+                <div class="inner-content">
+                        <h1 class="p1-heading">Get More Done with whitepace</h1>
+                        <p style="font-size: 15px;">Project management software that enables your teams to collaborate, plan, analyze and manage everyday tasks</p>
+                        <button class="try" style="width: 40%; height: 20%;">Try whitespcae free </button>
+                </div>
+                <div class="inner-img">
+                        
+                </div>
+                </div>
+            </div>
+        </div>
+        <div class="page2">
+            <div class="page2-content">
+                
+                <div class="p2-inner">
+                        <h1 class="p1-heading">Project Mangement</h1>
+                        <p style="font-size: 15px;">Images, videos, PDFs and audio files are supported. Create math expressions and diagrams directly from the app. Take photos with the mobile app and save them to a note.</p>
+                        <button class="getstart">Get started</button>
+                </div>
+                <div class="p2-inner-img">
+                        
+                </div>
+            </div>
+        </div>
+        <div class="page3">
+            <div class="page3-content">
+                
+                <div class="p3-inner">
+                        <h1 class="p3-heading">Use as Extension</h1>
+                        <p style="font-size: 15px;">Images, videos, PDFs and audio files are supported. Create math expressions and diagrams directly from the app. Take photos with the mobile app and save them to a note.</p>
+                        <button class="getstart">let's Go</button>
+                </div>
+                <div class="p3-inner-img">
+                        
+                </div>
+            </div>
+        </div>
+
+        <div class="page4">
+            <div class="page4-title">
+                <h1 class="p4-title">Choose Your Plan</h1>
+                <p >Whether you want to get organized, keep your personal life on track, or boost workplace productivity, Evernote has the right plan for you.</p>
+            </div>
+            <div class="page4-content">
+                <div class="p4-content1">
+                    <div class="c1-text">
+                        <h3>Free</h3>
+                        <h2>$0</h2>
+                        <p>Capture ideas and find them quickly</p>
+                    </div>
+                    <p>Sync unlimited devices</p>
+                    <p>10 GB monthly uploads</p>
+                    <p>200 MB max. note size</p>
+                    <p>Customize Home dashboard and access extra widgets</p>
+                    <p>Connect primary Google Calendar account</p>
+                    <p>Add due dates, reminders, and notifications to your tasks</p>
+                    <button class="c1-btn">get started </button>
+                </div>
+                <div class="p4-content2">
+                    <div class="c1-text">
+                        <h3>Personal</h3>
+                        <h2 style="color: #FFE492;">$11.99</h2>
+                        <p>Capture ideas and find them quickly</p>
+                    </div>
+                    <p>Sync unlimited devices</p>
+                    <p>10 GB monthly uploads</p>
+                    <p>200 MB max. note size</p>
+                    <p>Customize Home dashboard and access extra widgets</p>
+                    <p>Connect primary Google Calendar account</p>
+                    <p>Add due dates, reminders, and notifications to your tasks</p>
+                    <button class="c2-btn">get started </button>
+                </div>
+                <div class="p4-content1">
+                      <div class="c1-text">
+                        <h3>Organizational</h3>
+                        <h2>$49.99</h2>
+                        <p>Capture ideas and find them quickly</p>
+                    </div>
+                    <p>Sync unlimited devices</p>
+                    <p>10 GB monthly uploads</p>
+                    <p>200 MB max. note size</p>
+                    <p>Customize Home dashboard and access extra widgets</p>
+                    <p>Connect primary Google Calendar account</p>
+                    <p>Add due dates, reminders, and notifications to your tasks</p>
+                    <button class="c1-btn">get started </button>
+                </div>
+            </div>
+        </div>
+        <div class="page5">
+            <div class="sponsors">
+                <div class="sp-title">
+                    <h1>Our sponsors</h1>
+                </div>
+                <div class="cmpny">
+                    <img class="cmp-img" src="img/apple.png" alt="">
+                    <img class="cmp-img" src="img/microsoft.png" alt="">
+                    <img class="cmp-img" src="img/slack.png" alt="">
+                    <img class="cmp-img" src="img/google.png" alt="">
+                </div>
+            </div>
+            <div class="review">
+                <div class="review-title">
+                    <h1>What Our Clients Says</h1>
+                </div>
+                <div class="review-container">
+                    <div class="review-cards" style="color: #043873;">
+                        <h1>"</h1>
+                        <p>Whitepate is designed as a collaboration tool for businesses that is a full project management solution.</p>
+                        <hr>
+                        <div class="profile">
+                            <img class="profile-img" src="img/profile1.png" alt="">
+                            <div class="profile-data">
+                                <strong><p style="color: #043873;">Oberon Shaw, MCH</p></strong>
+                                <p>Head of Talent Acquisition, North America</p>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="review-cards" style="background-color: #4694f3; color: #f0eada;">
+                        <h1>"</h1>
+                        <p>Whitepate is designed as a collaboration tool for businesses that is a full project management solution.</p>
+                        <hr>
+                        <div class="profile" >
+                            <img class="profile-img" src="img/profile2.png" alt="">
+                            <div class="profile-data">
+                                <strong><p style="color: #043873;">Oberon Shaw, MCH</p></strong>
+                                <p>Head of Talent Acquisition, North America</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-cards" style="background-color: #4597fc; color: #f0eada;">
+                        <h1>"</h1>
+                        <p>Whitepate is designed as a collaboration tool for businesses that is a full project management solution.</p>
+                        <hr>
+                        <div class="profile">
+                            <img class="profile-img" src="img/profile3.png" alt="">
+                            <div class="profile-data">
+                                <strong><p style="color: #043873;">Oberon Shaw, MCH</p></strong>
+                                <p>Head of Talent Acquisition, North America</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer">
+                <div class="f-inner">
+                    <h4>WhiteSpace</h4>
+                    <p>whitepace was created for the new ways we live and work. We make a better workspace around the world</p>
+                </div>
+                <div class="f-inner">
+                    <h4>Product</h4>
+                    <p style="color: #FFE492;">Overview</p>
+                    <p>Pricing</p>
+                    <p>Customer stories</p>
+                </div>
+                <div class="f-inner">
+                    <h4>Resources</h4>
+                    <p>Blog</p>
+                    <p>Guides & tutorials</p>
+                    <p>Help center</p>
+                </div>
+                <div class="f-inner">
+                    <h4>Company</h4>
+                    <p>About us</p>
+                    <p>Careers</p>
+                    <p>Media kit</p>
+                </div>
+                <div class="f-inner">
+                    <h3>Try It Today</h3>
+                    <p>Get started for free.
+                        Add your whole team as your needs grow.</p>
+                    <button class="start-today-btn">Start today <i class="material-Icons">Arrow Forward</i></button>
+                </div>
+            </div>
+        </div>
+    </body>
+
+</html>
